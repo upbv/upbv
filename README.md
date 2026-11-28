@@ -7,13 +7,13 @@ Areas of expertise:
 - Databases: MySQL schema design, query optimization and data modelling.
 - Web and serving: Nginx configuration, reverse proxying, load balancing and performance tuning, as well as frontend work with HTML and CSS.
 
-I am the creator of several internal tools and automation frameworks. Find out more at [github.com/vispce](https://github.com/vispce).
+I am the creator of several internal tools and automation frameworks. Find out more at [github.com/upbv](https://github.com/upbv).
 
 ---
 
 ### Profiles:
 
-* [GitHub](https://github.com/vispce)
+* [GitHub](https://github.com/upbv)
 * [Email](mailto:vispce@gmail.com)
 
 ---
