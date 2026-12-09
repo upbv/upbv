@@ -9,7 +9,6 @@ Areas of expertise:
 - **Databases:** MySQL schema design, query optimization and data modelling.
 - **Web and serving:** Nginx configuration, reverse proxying, load balancing and performance tuning, as well as frontend work with HTML and CSS.
 
-I am the creator of several internal tools and automation frameworks.
 ---
 ### Tech Stack:
 ![Ansible](https://img.shields.io/badge/-Ansible-4A4E69?style=flat-square&logo=ansible&logoColor=white)
