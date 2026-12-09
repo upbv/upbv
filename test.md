@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.jpg" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=200&section=header&text=Your%20Name&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%20%C2%B7%20Welcome&descAlignY=60&descSize=18" width="100%" />
 
-# Your Name
-
-*Frontend Engineer · Based in Shanghai*
+*Frontend Engineer · Shanghai*   (｡･ω･｡)ﾉ
 
 ![Email](https://img.shields.io/badge/Email-you@example.com-9A8C98?style=flat-square&logo=gmail&logoColor=white)
 ![Blog](https://img.shields.io/badge/Blog-yourblog.com-C9ADA7?style=flat-square&logo=rss&logoColor=white)
@@ -15,10 +13,6 @@
 
 ---
 
-<table>
-<tr>
-<td width="62%" valign="top">
-
 ## About
 
 I build web products that are clean, reliable, and quietly well-crafted.
@@ -27,16 +21,7 @@ Good design is restrained; good code is readable.
 - Currently: Frontend Engineer at XX Company
 - Learning: Rust / WebGL
 - Off-screen: anime, film photography, coffee
-- Favorite: your favorite anime / character here
-
-</td>
-<td width="38%" align="center">
-
-<img src="assets/character.png" width="220" alt="character" />
-
-</td>
-</tr>
-</table>
+- Favorite: your favorite anime here
 
 ## Skills
 
@@ -65,15 +50,15 @@ Good design is restrained; good code is readable.
 
 **XX University** · B.S. in Computer Science · 2018 – 2022
 
-## GitHub Stats
+## GitHub
 
 <div align="center">
 
-<img height="160" src="https://github-stats-extended.vercel.app/api?username=yourname&show_icons=true&hide_border=true&bg_color=F4EFF3&title_color=4A4E69&icon_color=9A8C98&text_color=6B6577&ring_color=C9ADA7&border_radius=14" />
-<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yourname&layout=compact&hide_border=true&bg_color=F4EFF3&title_color=4A4E69&text_color=6B6577&border_radius=14" />
+![Followers](https://img.shields.io/github/followers/yourname?style=flat-square&color=9A8C98&label=followers)
+![Stars](https://img.shields.io/github/stars/yourname/project-one?style=flat-square&color=C9ADA7&label=project-one%20stars)
+![Last commit](https://img.shields.io/github/last-commit/yourname/project-one?style=flat-square&color=8E9AAF)
+![Top language](https://img.shields.io/github/languages/top/yourname/project-one?style=flat-square&color=4A4E69)
 
-<img src="https://streak-stats.demolab.com/?user=yourname&hide_border=true&background=F4EFF3&ring=9A8C98&fire=C9ADA7&currStreakNum=4A4E69&sideNums=4A4E69&currStreakLabel=9A8C98&sideLabels=6B6577&dates=8E9AAF&border_radius=14" height="160" />
-
-<img src="assets/footer.jpg" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A3B1C6,50:B8A9C9,100:D4C2CF&height=120&section=footer&text=%E3%81%BE%E3%81%9F%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%97%E3%82%87%E3%81%86&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
 
 </div>
