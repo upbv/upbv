@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:48CAE4,35:0096C7,70:023E8A,100:03045E&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
 
 </div>
 
@@ -34,6 +34,6 @@ I am the creator of several internal tools and automation frameworks.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:48CAE4,35:0096C7,70:023E8A,100:03045E&height=120&section=footer" width="100%" />
 
 </div>
