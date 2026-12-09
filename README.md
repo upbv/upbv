@@ -1,7 +1,6 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
 </div>
-
 Hi, I'm upbv. I work as a DevOps / Full-Stack Engineer on cloud infrastructure, building automated, containerized and scalable systems.
 Areas of expertise:
 - **Infrastructure and automation:** I work with Ansible, Docker, Kubernetes, and Harbor on a daily basis, designing CI/CD pipelines and managing infrastructure as code. I also have solid experience with Linux, Red Hat based systems, and Ceph distributed storage.
