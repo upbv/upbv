@@ -1,6 +1,5 @@
-cat README.md                                                                                    upbv/git/main !
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=Welcome&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
 </div>
 
 Hi, I'm upbv. I work as a DevOps / Full-Stack Engineer on cloud infrastructure, building automated, containerized and scalable systems.
