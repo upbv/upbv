@@ -31,3 +31,9 @@ I am the creator of several internal tools and automation frameworks.
 ![Python](https://img.shields.io/badge/-Python-4A4E69?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-9A8C98?style=flat-square&logo=mysql&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/-CI%2FCD-C9ADA7?style=flat-square&logo=gitlab&logoColor=white)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=120&section=footer" width="100%" />
+
+</div>
