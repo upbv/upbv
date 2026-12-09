@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:48CAE4,35:0096C7,70:023E8A,100:03045E&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=upbv&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
 </div>
 
 Hi, I'm upbv. I work as a DevOps / Full-Stack Engineer on cloud infrastructure, building automated, containerized and scalable systems.
@@ -26,5 +26,5 @@ Areas of expertise:
 ![MySQL](https://img.shields.io/badge/-MySQL-9A8C98?style=flat-square&logo=mysql&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/-CI%2FCD-C9ADA7?style=flat-square&logo=gitlab&logoColor=white)
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:48CAE4,35:0096C7,70:023E8A,100:03045E&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=120&section=footer" width="100%" />
 </div>
